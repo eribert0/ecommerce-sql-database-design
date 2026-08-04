@@ -13,8 +13,8 @@ Pedidos, Itens do Pedido, Fornecedor-Produto (relação N:N).
 - Relação N:N entre fornecedores e produtos, com preço de compra por fornecedor.
 
 ## Status
-🚧 Em andamento — schema criado e testado do zero. Próximos passos:
-popular com dados fictícios e escrever queries analíticas de negócio.
+🚧 Em andamento — schema e dados fictícios criados. Próximo passo:
+escrever queries analíticas de negócio.
 
 ## Como rodar
 1. Crie um banco PostgreSQL vazio.
